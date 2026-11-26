@@ -6,9 +6,9 @@
 </div>
 
 
-Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lanêÂ§ado em 22/09/2026) com grêÂ¡ficos de preêÂ§o, benchmarks e effort êâ custo, as mudanêÂ§as de API e o plano de atualizaêÂ§êÂ£o dos sistemas INEMA.
+Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lanêÂ§ado em 22/09/2026) com grêÂ¡ficos de preêÂ§o, benchmarks e effort êâ custo, as mudanêÂ§as de API e o plano de atualizaêÂ§êÂ£o dos sistemas ARCKHÉ.
 
-ê°Å¸ââ **PêÂ¡gina:** https://inematds.github.io/opus55/
+ê°Å¸ââ **PêÂ¡gina:** https://linnoff88-dev.github.io/arckhe-/
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@ Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lanêÂ§ado em 22/09/2026) c
 - Benchmarks do system card e o ranking independente da Artificial Analysis
 - Curva de effort êâ custo por tarefa
 - MudanêÂ§as de API, com exemplo antes/depois
-- InventêÂ¡rio dos sistemas INEMA que usam Claude e o plano de atualizaêÂ§êÂ£o por prioridade
+- InventêÂ¡rio dos sistemas ARCKHÉ que usam Claude e o plano de atualizaêÂ§êÂ£o por prioridade
 
 ## Metodologia
 

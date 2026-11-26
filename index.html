@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Claude Opus 5.5 — Pesquisa e Plano de Atualizaçêo</title>
-<meta name="description" content="Pesquisa profunda sobre o Claude Opus 5.5 (lançado em 22/09/2026): preços, benchmarks, mudanças de API e o plano de atualizaçêo dos sistemas INEMA.">
+<meta name="description" content="Pesquisa profunda sobre o Claude Opus 5.5 (lançado em 22/09/2026): preços, benchmarks, mudanças de API e o plano de atualizaçêo dos sistemas ARCKHÉ.">
 <meta property="og:title" content="Claude Opus 5.5 — Pesquisa e Plano de Atualizaçêo">
 <meta property="og:description" content="Preços, benchmarks em gráficos, breaking changes e o que atualizar em cada sistema.">
-<meta property="og:image" content="https://inematds.github.io/opus55/capa/capa.png">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/capa/capa.png">
 <style>
   :root{
     --bg:#0f0e0c;--bg2:#16140f;--card:#1a1815;--ink:#f5f1ea;--mut:#a39e94;--faint:#6f6a61;
@@ -145,9 +145,9 @@
 <header class="hero">
   <div class="bgimg" role="img" aria-label="Núcleo de cristal luminoso sobre um salêo de servidores com barras de gráfico subindo"></div>
   <div class="wrap">
-    <span class="tag">Pesquisa · INEMA.CLUB · 22/09/2026</span>
+    <span class="tag">Pesquisa · ARCKHÉ AI · 22/09/2026</span>
     <h1>Claude Opus 5.5</h1>
-    <p class="lede">O que a Anthropic lançou hoje, quanto custa, onde ganha e onde perde nos benchmarks e o que muda na API. No fim, o que precisamos atualizar em cada sistema INEMA para usar o novo modelo.</p>
+    <p class="lede">O que a Anthropic lançou hoje, quanto custa, onde ganha e onde perde nos benchmarks e o que muda na API. No fim, o que precisamos atualizar em cada sistema ARCKHÉ para usar o novo modelo.</p>
     <div class="meta">
       <span class="pill">API ID <b>claude-opus-5-5</b></span>
       <span class="pill">Contexto <b>1M</b> · saída <b>128K</b></span>
@@ -248,7 +248,7 @@
       <tr><td>ultracode</td><td>1h35m</td><td>US$ 18,69</td><td>?</td><td>42</td><td>Nêo criou workflows; funcionou como xhigh</td></tr>
     </tbody>
   </table></div>
-  <p class="h2sub" style="margin-top:12px">O experimento do GPT-6 Astra com o mesmo desenho chegou ao mesmo padrêo: o nível máximo nêo foi o preferido, e lá o vencedor foi o <code>medium</code>. Gráficos, os oito padrões e os limites dos dados estêo em <a href="https://inematds.github.io/modelos/guia/esforco/">Esforço na prática</a> (<a href="https://inematds.github.io/modelos/guia/en/esforco/">EN</a> · <a href="https://inematds.github.io/modelos/guia/es/esforco/">ES</a>).</p>
+  <p class="h2sub" style="margin-top:12px">O experimento do GPT-6 Astra com o mesmo desenho chegou ao mesmo padrêo: o nível máximo nêo foi o preferido, e lá o vencedor foi o <code>medium</code>. Gráficos, os oito padrões e os limites dos dados estêo em <a href="https://linnoff88-dev.github.io/arckhe-/guia/esforco/">Esforço na prática</a> (<a href="https://linnoff88-dev.github.io/arckhe-/guia/en/esforco/">EN</a> · <a href="https://linnoff88-dev.github.io/arckhe-/guia/es/esforco/">ES</a>).</p>
   <div class="note acc">
     <b>Opiniêo do Nei:</b> usar o Opus 5.5 em <code>medium</code> é a melhor opçêo para o dia a dia. Suba para <code>high</code> quando precisar de mais raciocínio e deixe o <code>xhigh</code> para caso extremo. O mesmo vale para o GPT-6 Astra. O <code>max</code> fica de fora.
   </div>
@@ -306,15 +306,15 @@ client.messages.create(model="claude-opus-5-5", max_tokens=16000,
       <tr><td>openpcbotv3 (tiers OpenRouter)</td><td>haiku-4.5 / sonnet-5</td><td>OpenRouter, <code>temperature 0.4</code></td><td>Se o tier premium virar Opus 5.5, tirar o <code>temperature</code>. Corrigir a tabela de preço do opus-5 (está 15/75, o certo é 5/25).</td><td><span class="prio media">MÉDIA</span></td></tr>
       <tr><td><b>cerebro-vip</b> (API de chat)</td><td>opus-4.8, sonnet-5, fable-5 (padrêo glm-5.2)</td><td>OpenRouter, <code>temperature 0.2</code></td><td>Incluir o Opus 5.5 na lista e nêo enviar <code>temperature</code> para modelos Claude 4.7+.</td><td><span class="prio media">MÉDIA</span></td></tr>
       <tr><td>cerebro-vip e telegramtopicosindex (crons)</td><td>alias <code>sonnet</code></td><td>CLI 2.1.63</td><td>Mesma correçêo de PATH dos schedulers.</td><td><span class="prio media">MÉDIA</span></td></tr>
-      <tr><td>inemaccvbot (parado)</td><td><code>claude-opus-5</code>, effort low</td><td>CLI</td><td>Trocar para <code>claude-opus-5-5</code> quando for reativado.</td><td><span class="prio media">MÉDIA</span></td></tr>
+      <tr><td>ARCKHÉccvbot (parado)</td><td><code>claude-opus-5</code>, effort low</td><td>CLI</td><td>Trocar para <code>claude-opus-5-5</code> quando for reativado.</td><td><span class="prio media">MÉDIA</span></td></tr>
       <tr><td>musicavideo</td><td><code>claude-fable-5</code></td><td>CLI</td><td>Decisêo de produto: testar o Opus 5.5, que no system card supera o Fable 5.1 na maioria dos testes e custa 60% menos.</td><td><span class="prio media">MÉDIA</span></td></tr>
-      <tr><td>inemaccbot (10 perfis)</td><td>alias <code>sonnet</code>, effort low</td><td>CLI</td><td>Nada agora. O Sonnet 5.5 chega em semanas e o alias sobe sozinho.</td><td><span class="prio baixa">BAIXA</span></td></tr>
+      <tr><td>ARCKHÉccbot (10 perfis)</td><td>alias <code>sonnet</code>, effort low</td><td>CLI</td><td>Nada agora. O Sonnet 5.5 chega em semanas e o alias sobe sozinho.</td><td><span class="prio baixa">BAIXA</span></td></tr>
       <tr><td>portal (chat do site)</td><td>haiku-4.5</td><td>OpenRouter</td><td>Nada agora. Aguardar o Haiku 5.5.</td><td><span class="prio baixa">BAIXA</span></td></tr>
       <tr><td>iccmonit</td><td><code>claude-haiku-4-5-20251001</code></td><td>SDK Python</td><td>Manter. Se um dia for para Opus 5.5, ler a resposta por <code>type</code> (hoje usa <code>content[0].text</code>, que quebra com thinking).</td><td><span class="prio baixa">BAIXA</span></td></tr>
-      <tr><td>claudebot, inemabot, dsh-sandbox</td><td>sonnet-4-6, opus-4-6, sonnet-4.5</td><td>vários</td><td>Legado parado. Atualizar só se voltarem a rodar.</td><td><span class="prio baixa">BAIXA</span></td></tr>
+      <tr><td>claudebot, ARCKHÉbot, dsh-sandbox</td><td>sonnet-4-6, opus-4-6, sonnet-4.5</td><td>vários</td><td>Legado parado. Atualizar só se voltarem a rodar.</td><td><span class="prio baixa">BAIXA</span></td></tr>
     </tbody>
   </table></div>
-  <p class="src">Levantamento somente leitura em 22/09/2026. Nêo usam Claude: inemanews, inemaeventos e as novidades do portal (Groq), webmcp-readiness, inemacbot, agentehermes, dsh-orchestrator e cerebro-pro.</p>
+  <p class="src">Levantamento somente leitura em 22/09/2026. Nêo usam Claude: ARCKHÉnews, ARCKHÉeventos e as novidades do portal (Groq), webmcp-readiness, ARCKHÉcbot, agentehermes, dsh-orchestrator e cerebro-pro.</p>
 </div></section>
 
 <!-- PLANO -->
@@ -401,7 +401,7 @@ systemctl --user daemon-reload &amp;&amp; systemctl --user restart 'yt-scheduler
 </main>
 
 <footer><div class="wrap">
-  INEMA.CLUB · Pesquisa sobre o Claude Opus 5.5 · 22/09/2026 · <a href="https://inema.club">inema.club</a>
+  ARCKHÉ AI · Pesquisa sobre o Claude Opus 5.5 · 22/09/2026 · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>
 </div></footer>
 
 <script>
