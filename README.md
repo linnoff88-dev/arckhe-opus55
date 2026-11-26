@@ -1,4 +1,4 @@
-﻿# Claude Opus 5.5 â€” Pesquisa e Plano de AtualizaÃ§Ã£o
+ï»¿# Claude Opus 5.5 ê¢â¬â Pesquisa e Plano de AtualizaêÂ§êÂ£o
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,31 +6,31 @@
 </div>
 
 
-Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lanÃ§ado em 22/09/2026) com grÃ¡ficos de preÃ§o, benchmarks e effort Ã— custo, as mudanÃ§as de API e o plano de atualizaÃ§Ã£o dos sistemas INEMA.
+Pesquisa sobre o **Claude Opus 5.5** (Anthropic, lanêÂ§ado em 22/09/2026) com grêÂ¡ficos de preêÂ§o, benchmarks e effort êâ custo, as mudanêÂ§as de API e o plano de atualizaêÂ§êÂ£o dos sistemas INEMA.
 
-ðŸ”— **PÃ¡gina:** https://inematds.github.io/opus55/
+ê°Å¸ââ **PêÂ¡gina:** https://inematds.github.io/opus55/
 
 | | |
 |---|---|
 | **API ID** | `claude-opus-5-5` (Bedrock: `anthropic.claude-opus-5-5`) |
-| **Contexto / saÃ­da** | 1M / 128K tokens |
-| **PreÃ§o** | US$ 4 entrada Â· US$ 20 saÃ­da Â· cache read US$ 0,20 (por milhÃ£o) |
-| **Effort padrÃ£o** | `medium` (no Opus 5 era `high`) |
-| **Breaking changes** | thinking nÃ£o desliga Â· sem `tool_choice` forÃ§ado Â· preserved thinking Â· computer use sÃ³ via `computer_toolset_20260801` |
+| **Contexto / saêÂ­da** | 1M / 128K tokens |
+| **PreêÂ§o** | US$ 4 entrada êÂ· US$ 20 saêÂ­da êÂ· cache read US$ 0,20 (por milhêÂ£o) |
+| **Effort padrêÂ£o** | `medium` (no Opus 5 era `high`) |
+| **Breaking changes** | thinking nêÂ£o desliga êÂ· sem `tool_choice` forêÂ§ado êÂ· preserved thinking êÂ· computer use sêÂ³ via `computer_toolset_20260801` |
 
-## ConteÃºdo
+## ConteêÂºdo
 
-- Resumo, preÃ§os e comparativo com Opus 5, Opus 4.8, Fable 5.1, Sonnet 5 e Haiku 4.5
+- Resumo, preêÂ§os e comparativo com Opus 5, Opus 4.8, Fable 5.1, Sonnet 5 e Haiku 4.5
 - Benchmarks do system card e o ranking independente da Artificial Analysis
-- Curva de effort Ã— custo por tarefa
-- MudanÃ§as de API, com exemplo antes/depois
-- InventÃ¡rio dos sistemas INEMA que usam Claude e o plano de atualizaÃ§Ã£o por prioridade
+- Curva de effort êâ custo por tarefa
+- MudanêÂ§as de API, com exemplo antes/depois
+- InventêÂ¡rio dos sistemas INEMA que usam Claude e o plano de atualizaêÂ§êÂ£o por prioridade
 
 ## Metodologia
 
-DocumentaÃ§Ã£o oficial da Anthropic (anÃºncio, docs, preÃ§os, guia de migraÃ§Ã£o, system card), cobertura de terceiros e um inventÃ¡rio local somente leitura, tudo em 22/09/2026. Cada grÃ¡fico usa uma Ãºnica tabela-fonte. Benchmarks oficiais sÃ£o auto-reportados. As fontes estÃ£o no fim da pÃ¡gina.
+DocumentaêÂ§êÂ£o oficial da Anthropic (anêÂºncio, docs, preêÂ§os, guia de migraêÂ§êÂ£o, system card), cobertura de terceiros e um inventêÂ¡rio local somente leitura, tudo em 22/09/2026. Cada grêÂ¡fico usa uma êÂºnica tabela-fonte. Benchmarks oficiais sêÂ£o auto-reportados. As fontes estêÂ£o no fim da pêÂ¡gina.
 
-PÃ¡gina Ãºnica (`index.html`), sem build. Capa em `capa/capa.png` e imagem de destaque em `assets/hero.jpg`, geradas com o image_gen do Codex.
+PêÂ¡gina êÂºnica (`index.html`), sem build. Capa em `capa/capa.png` e imagem de destaque em `assets/hero.jpg`, geradas com o image_gen do Codex.
 
 ---
 
