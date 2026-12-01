@@ -1,8 +1,8 @@
 ï»¿# Claude Opus 5.5 ê¢â¬â Pesquisa e Plano de AtualizaêÂ§êÂ£o
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -35,6 +35,6 @@ PêÂ¡gina êÂºnica (`index.html`), sem build. Capa em `capa/capa.png` e 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
